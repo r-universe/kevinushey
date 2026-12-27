@@ -1,6 +1,6 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/kevinushey/kevinushey.r-universe.dev
 	branch = HEAD
 [submodule "RcppRoll"]
 	path = RcppRoll
@@ -8,6 +8,9 @@
 [submodule "dotty"]
 	path = dotty
 	url = https://github.com/kevinushey/dotty
+[submodule "rws"]
+	path = rws
+	url = https://github.com/kevinushey/rws
 [submodule "sourcetools"]
 	path = sourcetools
 	url = https://github.com/kevinushey/sourcetools
